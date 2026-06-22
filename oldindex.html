@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanawadee Tithada</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rock+Salt&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            ;
+            background-color: #FFF2F2;
+            margin: 0;
+            padding: 0;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .navbar {
+            padding: 1rem 2rem;
+        }
+
+        .navbar a {
+            color: white;
+            font-weight: 700;
+        }
+
+        .container {
+            background-color: #9da8ce;
+            border-radius: 15px;
+            padding: 15px 30px;
+        }
+
+        nav .container {
+            background-color: #2D336B;
+        }
+
+        footer {
+            background-color: #2D336B;
+            color: white;
+        }
+
+        .card-container {
+            background-color: #A9B5DF;
+            padding: 20px 0 0 0;
+        }
+
+        .card-body {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .card-body img {
+            max-width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        .card-body-single img {
+            max-width: 50%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        .card-title {
+            font-size: 1.2rem;
+            margin-top: 15px;
+        }
+
+        .card-text {
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .card-body img {
+                max-width: 100%;
+            }
+
+            .card-title {
+                font-size: 1rem;
+            }
+        }
+
+        .btn-primary {
+            margin-top: 5%;
+        }
+
+        h5 {
+            margin-top: 8px;
+            font-weight: bold;
+        }
+
+        #performanceSection {
+            font-weight: bold;
+        }
+
+        .fa-solid {
+            color: white;
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: none;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container shadow">
+
+            <a class="navbar-brand text-white" href="index.html">Thanawadee Tithada</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#performanceSection">Performance</a>
+                    </li>
+                    <li class="nav-item" hidden>
+                        <a class="nav-link text-white" href="contact.html">Contact</a>
+                    </li>
+                    <!-- <li class="nav-item">
+                       <a class="nav-link text-white" href="cv.html">CV</a>
+                    </li> -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="img-cv text-center">
+        <img src="img/bar.jpg" width="100%">
+    </div>
+    <br>
+    <h2 class="text-center" id="performanceSection">Performance</h2>
+    <br>
+    <section class="container">
+        <!-- แถว1 -->
+        <div class="row d-flex justify-content-center card-container">
+            <div class="col-md-5 m-3">
+                <div class="card shadow">
+                    <h5 class="text-center">เว็บไซต์จองคิว</h5>
+                    <div class="card-body text-center">
+                        <div style="flex: 1; margin-right: 10px;">
+                            <img src="img-web/book.png" class="card-img-top" alt="Card image">
+                            <a href="http://booking-appointment.gt.tc/" class="btn btn-primary" target="_blank"
+                                rel="noopener noreferrer">
+                                ลูกค้า
+                            </a>
+                        </div>
+                        <div style="flex: 1;">
+                            <img src="img-web/bookad.png" class="card-img-top" alt="Card image">
+                            <a href="http://booking-appointment.gt.tc/data.php" class="btn btn-primary" target="_blank"
+                                rel="noopener noreferrer">แอดมิน</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-5 m-3">
+                <div class="card shadow">
+                    <h5 class="text-center">เว็บไซต์จองที่พัก</h5>
+                    <div class="card-body text-center">
+                        <div style="flex: 1; margin-right: 10px;">
+                            <img src="img-web/pha.png" class="card-img-top" alt="Card image">
+                            <a href="https://hotel.xo.je/login.php?email=thanawadeetit@gmail.com&password=12345"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                ลูกค้า
+                            </a>
+                        </div>
+                        <div style="flex: 1;">
+                            <img src="img-web/pha.png" class="card-img-top" alt="Card image">
+                            <a href="https://hotel.xo.je/login.php?email=baifern24260@gmail.com&password=12345"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">แอดมิน</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- แถว2 -->
+        <div class="row d-flex justify-content-center card-container">
+            <div class="col-md-5 m-3">
+                <div class="card shadow">
+                    <h5 class="text-center">DAILY PLANNER</h5>
+                    <div class="card-body-single text-center">
+                        <div style="padding: 16px;;">
+                            <img src="img-web/daliy.png" class="card-img-top" alt="Card image">
+                            <br>
+                            <a href="https://script.google.com/macros/s/AKfycbyDwtyDvVezDcVRr2PMesGIPxrCTdWFwGL1aqbmPeEDdKXel-1ggh-rlF-X7tht6BJX/exec"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                หน้าแอป
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-5 m-3">
+                <div class="card shadow">
+                    <h5 class="text-center">เว็บไซต์เช็คสต๊อก</h5>
+                    <div class="card-body-single text-center">
+                        <div style="padding: 16px;;">
+                            <img src="img-web/stock.png" class="card-img-top" alt="Card image">
+                            <br>
+                            <a href="https://02-web-stock.liveblog365.com?username=admin&password=12345"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                เช็คสต๊อก
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <!--<div class="col-md-5 m-3">
+                <div class="card shadow">
+                    <h5 class="text-center">เว็บไซต์ร้านขนม-mobile only</h5>
+                    <div class="card-body text-center">
+                        <div style="flex: 1; margin-right: 10px;">
+                            <img src="img-web/food.png" class="card-img-top" alt="Card image">
+                            <a href="http://menukahome-cafe.unaux.com?username=baifern&password=12345"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                ลูกค้า
+                            </a>
+                        </div>
+                        <div style="flex: 1;">
+                            <img src="img-web/food2.png" class="card-img-top" alt="Card image">
+                            <a href="http://menukahome-cafe.unaux.com?username=baifernadmin&password=12345"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">แอดมิน</a>
+                        </div>
+                    </div>
+                </div>
+            </div>-->
+        </div>
+
+        <!-- แถว3 -->
+        <div class="row d-flex justify-content-center card-container">
+            <div class="col-md-5 m-3">
+                <div class="card shadow">
+                    <h5 class="text-center">เว็บไซต์ติดตามสถานะเอกสาร</h5>
+                    <div class="card-body text-center">
+                        <div style="flex: 1; margin-right: 10px;">
+                            <img src="img-web/track.png" class="card-img-top" alt="Card image">
+                            <a href="https://document-tracking.xo.je?email=baifern24260@gmail.com&password=12345"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                ลูกค้า
+                            </a>
+                        </div>
+                        <div style="flex: 1;">
+                            <img src="img-web/track.png" class="card-img-top" alt="Card image">
+                            <a href="https://document-tracking.xo.je?email=thanawadee.titha@gmail.com&password=12345"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">แอดมิน</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-5 m-3">
+                <div class="card shadow">
+                    <h5 class="text-center">สต๊อกสินค้า</h5>
+                    <div class="card-body text-center">
+                        <div style="flex: 1; margin-right: 10px;">
+                            <img src="img-web/glide.png" class="card-img-top" alt="Card image">
+                            <a href="https://readystock-c99w.glide.page" class="btn btn-primary" target="_blank"
+                                rel="noopener noreferrer">
+                                Gilde APP
+                            </a>
+                        </div>
+                        <div style="flex: 1;">
+                            <img src="img-web/app.png" class="card-img-top" alt="Card image">
+                            <a href="https://www.appsheet.com/start/74592dfd-6940-4939-aab8-f5973de50ed6"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">APP SHEET</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+
+
+        <div class="row d-flex justify-content-center card-container">
+            <div class="col-md-5 m-3">
+                <div class="card shadow">
+                    <h5 class="text-center">เว็บไซต์รายรับ-รายจ่าย</h5>
+                    <div class="card-body-single text-center">
+                        <div style="    padding: 16px;">
+                            <img src="img-web/Income.png" class="card-img-top" alt="Card image">
+                            <br>
+                            <a href="https://finance-web.xo.je/finance-main/" class="btn btn-primary" target="_blank"
+                                rel="noopener noreferrer">
+                                รายรับ-รายจ่าย
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-5 m-3">
+                <div class="card shadow">
+                    <h5 class="text-center">เว็บแสดงสินค้า-บริษัท/ร้านค้า</h5>
+                    <div class="card-body text-center">
+                        <div style="flex: 1; margin-right: 10px;">
+                            <img src="img-web/1product2.png" class="card-img-top" alt="Card image">
+                            <a href="https://compay-web.xo.je/" class="btn btn-primary" target="_blank"
+                                rel="noopener noreferrer">
+                                ลูกค้า
+                            </a>
+                        </div>
+                        <div style="flex: 1;">
+                            <img src="img-web/product2.png" class="card-img-top" alt="Card image">
+                            <a href="https://compay-web.xo.je/login.php?email=thanawadeetest@gmail.com&password=123"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">แอดมิน</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- แถว4 -->
+        <div class="row d-flex justify-content-center card-container">
+            <div class="col-md-5 m-3">
+                <div class="card shadow">
+                    <h5 class="text-center">เช็คสถานะสินค้า</h5>
+                    <div class="card-body text-center">
+                        <div style="flex: 1; margin-right: 10px;">
+                            <img src="img-web/googlesheet.png" class="card-img-top" alt="Card image">
+                            <a href="https://docs.google.com/spreadsheets/d/1AlfMbBLtSQ1MCrW8RDfpSqVDkjcgbSG1zKRMaAPInCA/edit?gid=1316353460#gid=1316353460"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                google sheet
+                            </a>
+                        </div>
+                        <div style="flex: 1;">
+                            <img src="img-web/googlesheet1.png" class="card-img-top" alt="Card image">
+                            <a href="https://script.google.com/macros/s/AKfycbw89HHxNQkqmc2xrQbJtbhq7wDfrK4pS6z7R6AC-bgyF_eNumxZMNB8jRSD2IGB_vqT/exec"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">ลูกค้า</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-5 m-3">
+                <div class="card shadow">
+                    <h5 class="text-center">เช็คสถานะสินค้า</h5>
+                    <div class="card-body text-center">
+                        <div style="flex: 1; margin-right: 10px;">
+                            <img src="img-web/googlesheet.png" class="card-img-top" alt="Card image">
+                            <a href="https://docs.google.com/spreadsheets/d/1ZIJEN5x1iS0G93Q8CrR5L-PhV323nMfik-yIN7u4dK4/edit?gid=1316353460#gid=1316353460"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                google sheet
+                            </a>
+                        </div>
+                        <div style="flex: 1;">
+                            <img src="img-web/googlesheet2.png" class="card-img-top" alt="Card image">
+                            <a href="https://script.google.com/macros/s/AKfycbw2ZifJ_diKOHcdMfsagC3qQkfgfMyyIUWIQuX1vuJp1rXzpRtp0Lf0hWT9HbEZgZvCFA/exec"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">ลูกค้า</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- แถว5.5 -->
+        <div class="row d-flex justify-content-center card-container">
+            <div class="col-md-5 m-3">
+                <div class="card shadow">
+                    <h5 class="text-center">เว็บไซต์บันทึกคะแนน/เกรดแต่ละวิชา</h5>
+                    <div class="card-body-single text-center">
+                        <div style="    padding: 16px;">
+                            <img src="img-web/record_stu.png" class="card-img-top" alt="Card image">
+                            <br>
+                            <a href="https://registrar-web.xo.je/" class="btn btn-primary" target="_blank"
+                                rel="noopener noreferrer">
+                                บันทึกข้อมูล
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-5 m-3">
+                <div class="card shadow">
+                    <h5 class="text-center">เว็บไซต์จองคิว</h5>
+                    <div class="card-body text-center">
+                        <div style="flex: 1; margin-right: 10px;">
+                            <img src="img-web/premiumn.png" class="card-img-top" alt="Card image">
+                            <a href="http://app-premium.xo.je/" class="btn btn-primary" target="_blank"
+                                rel="noopener noreferrer">
+                                ลูกค้า
+                            </a>
+                        </div>
+                        <div style="flex: 1;">
+                            <img src="img-web/premiumnad.png" class="card-img-top" alt="Card image">
+                            <a href="http://app-premium.xo.je/login.php?username=admin&password=1234"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">แอดมิน</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- แถว6-->
+        <div class="row d-flex justify-content-center card-container">
+            <div class="col-md-5 m-3">
+                <div class="card shadow">
+                    <h5 class="text-center">เว็บไซต์สแกนสั่งอาหาร</h5>
+                    <div class="card-body text-center">
+                        <div style="flex: 1; margin-right: 10px;">
+                            <img src="img-web/QRCode.png" class="card-img-top" alt="Card image">
+                            <a href="https://scan-order.xo.je?username=user&password=12345" class="btn btn-primary"
+                                target="_blank" rel="noopener noreferrer">
+                                QR Code โต๊ะ
+                            </a>
+                        </div>
+                        <div style="flex: 1;">
+                            <img src="img-web/Scan.png" class="card-img-top" alt="Card image">
+                            <a href="https://scan-order.xo.je?username=user&password=12345" class="btn btn-primary"
+                                target="_blank" rel="noopener noreferrer">แอดมิน</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-5 m-3">
+                <div class="card shadow">
+                    <h5 class="text-center">CRUD + Google Sheet</h5>
+                    <div class="card-body text-center">
+                        <div style="flex: 1; margin-right: 10px;">
+                            <img src="img-web/Scan2.png" class="card-img-top" alt="Card image">
+                            <a href="https://docs.google.com/spreadsheets/d/1NIqS49gu6uiEIaSuJhnTifvQd-eQvmkO4PwEZjdBLkY/edit?gid=0#gid=0"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                Google Sheet
+                            </a>
+                        </div>
+                        <div style="flex: 1;">
+                            <img src="img-web/Scan1.png" class="card-img-top" alt="Card image">
+                            <a href="https://script.google.com/macros/s/AKfycbxaakyPZVe7Q4bQJ2_Ciel66uA1jBloRIAsaDMNRnMsItyCv79RsLIHQ7ReA4Qz0OtH/exec"
+                                class="btn btn-primary" target="_blank" rel="noopener noreferrer">หน้าบันทึกข้อมูล</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer text-center py-3 mt-3">
+        <p>&copy; 2025 Thanawadee Tithada | All Rights Reserved</p>
+    </footer>
+
+    <!-- Bootstrap and Font Awesome -->
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>
